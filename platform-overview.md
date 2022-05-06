@@ -23,8 +23,8 @@ As I said, we truly believe that processes should be supported for proper system
 
 ## Why are we different from other players and why do we believe our solution is soo good?
 
-We developed a platform (Process Automation Platform) that allows us to build *modern* applications in a *competitive* way. 
-Wait a minute, *modern* and *competitive*? Too good to be true right?!
+In a nutshell, we developed a Process Automation Platform (PAP) that allows us to **build modern applications in a competitive way**. 
+Wait a minute, *"modern application"* and *"competitive way"*? Too good to be true right?!
 So let's dive into this a little bit. 
 
 ### Modern Applications
@@ -34,7 +34,7 @@ the systems we build are based on one of the most modern tool stacks in the soft
 **VueJS** and **Spring Boot**.
 
 > **Disclaimer**: I don't want to be too technical in this post. 
-For that reason, I will focus on two of the main technologies that compose the architecture of the application to explain why we are building **modern applications**. If you are interested in a detailed discussion of our architecture, you can check this [post](architecture).
+For that reason, I will only focus on two of the main technologies that compose our architecture to explain why we are building **modern applications**. If you are interested in a detailed discussion of our architecture, you can check this [post](architecture).
 
 **VueJS** is a front-end framework for building single-page applications that has many advantages such as: 
 * Simplicity,
@@ -45,7 +45,7 @@ For that reason, I will focus on two of the main technologies that compose the a
 * Vibrant Community, and
 * Huge Ecosystem (there are many available frameworks and libraries ready to use).
 
-Again, I don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that I would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, represent almost the entire market share of solutions for this niche.
+Again, I don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that I would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, they represent almost the entire market share of solutions for this niche.
 
 **Spring Boot** is a framework based on Java and Spring that is used to build the back-end layer of our applications. 
 I believe that you have ever heard about Java and Spring in the last few years but in case you are not familiar with those technologies you can find a great article
@@ -54,7 +54,7 @@ To summarize the benefits of this framework we can mention:
 * **Cloudiness**: ready to be deployed in a cloud platform,
 * **Huge Ecosystem**: Since Spring Boot is ultimately a Java-based framework, there is almost certainly a library to do anything you might need one day. And if not, we can build it for you.
 
-Now that I talked about what we are developing (beautiful and modern web applications based on VueJS and Spring Boot) let me show you the best part: how we are building such applications in a competitive way.
+Now that I talked about what we are developing (modern web applications based on VueJS and Spring Boot) let me show you the best part: how we are building such applications in a competitive way.
 
 ### Process Automation Platform
 
@@ -68,21 +68,4 @@ Our solution for build PAP is based on three components:
 
 
 ### Reference Architecture
-
-
-
-(I talk later in this post what exactly *modern* means) in a competitive way (hold on I will also talk later what *competitive* means here).
-  
-
-
-<!-- a paragraph that makes the reader continue to read the post... -->
-This is the first of a series of posts that aims at presenting our platform that 
-
-
-
-
-## Introduction
-We are very glad to present our platform 
-
-On this post we present an overview of our platform for process automation (AKA Process Automation Platform PAP). The solution is part of an open source project 
 
