@@ -4,13 +4,13 @@ This post aims at presenting an overview of our platform for process automation 
 
 ## What problem are we targeting?
 
-In spite of the huge amount of money and effort that has been invested in IT solutions, the reality is that, for many companies, most of their critical business processes are still being conducted without a proper system. 
+In spite of the huge amount of money and effort that has been invested in IT solutions, the reality is that, for many companies, most of their critical business processes are still being conducted without proper systems. 
 Have you ever heard about processes that are conducted through emails exchange, phone calls, and manual integration between systems?
 
 This scenario may produce a collection of problems such as:
 * *Accountability*: it's hard to say which participant is right and which has made a mistake when something wrong happened during the execution of a process.
 * *Productivity*: it's also hard to know what workers are doing the work properly and what workers are not.
-* *Optimization*: how can we improve the processes if they are explicit?
+* *Optimization*: how can we improve processes if they are explicit?
 * *Integration*: performing integrations manually is one of the most error-prone and costly activities in a process.
 
 I've just mentioned a few problems but I'm sure we can increase this list with many other issues and the most difficult should be to pick the one that affects your company the most. 
