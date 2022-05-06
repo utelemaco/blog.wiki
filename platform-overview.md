@@ -20,25 +20,44 @@ So let's dive into this a little bit.
 ### Modern Applications
 
 We have a large experience in building web applications for many industries and sectors and 
-the systems we build are based on one of the most modern tool stacks in the software industry.
-As I don't want to be so technical here (you can find a detailed post about this tool stack [here| tool-stack]),
-I will talk about two of the main tools that compose our stack: 
-**VueJS** and **Spring**.
+the systems we build are based on one of the most modern tool stacks in the software industry:
+**VueJS** and **Spring Boot**.
 
-VueJS is a front-end framework for building modern web applications that, along with Angular and React, represent almost the entire market share of solutions for single-page applications.
-Simplicity
+> **Disclaimer**: I don't want to be too technical in this post. 
+For that reason, I will focus on two of the main technologies that compose the architecture of the application to explain why we are building **modern applications**. If you are interested in a detailed discussion of our architecture, you can check this [post](architecture).
 
-Simplicity. You can write your Vue app within 5-6 code lines. ...
-Component-based architecture. Like Angular and React, the Vue js framework follows a component-based architecture. ...
-Reusability. ...
-High performance. ...
-Documentation. ...
-Cross-platform. ...
-Frameworks and libraries. ...
-Virtual-DOM.
+**VueJS** is a front-end framework for building single-page applications that has many advantages such as: 
+* Simplicity,
+* Component-based Architecture and Reusability, 
+* High performance,
+* Vast Documentation,
+* Cross-platform and Responsiveness,
+* Vibrant Community, and
+* Huge Ecosystem (there are many available frameworks and libraries ready to use).
+
+Again, I don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that I would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, represent almost the entire market share of solutions for this niche.
+
+**Spring Boot** is a framework based on Java and Spring that is used to build the back-end layer of our applications. 
+I believe that you have ever heard about Java and Spring in the last few years but in case you are not familiar with those technologies you can find a great article
+[here](https://springtutorials.com/twelve-reasons-to-use-spring-framework/).
+To summarize the benefits of this framework we can mention: 
+* **Cloudiness**: ready to be deployed in a cloud platform,
+* **Huge Ecosystem**: Since Spring Boot is ultimately a Java-based framework, there is almost certainly a library to do anything you might need one day. And if not, we can build it for you.
+
+Now that I talked about what we are developing (beautiful and modern web applications based on VueJS and Spring Boot) let me show you the best part: how we are building such applications in a competitive way.
+
+### Process Automation Platform
+
+Our solution for build PAP is based on three components:
+
+* A Reference Architecture
+* A Code Generator
+* A Sofware Development Process
+
+**insert an image here**
 
 
-we master many of the frameworks and platforms for 
+### Reference Architecture
 
 
 
