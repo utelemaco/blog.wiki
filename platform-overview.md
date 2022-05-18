@@ -34,7 +34,7 @@ the systems we build are based on one of the most modern tool stacks in the soft
 **VueJS** and **Spring Boot**.
 
 > **Disclaimer**: I don't want to be too technical in this post. 
-For that reason, I will only focus on two of the main technologies that compose our architecture to explain why we are building **modern applications**. If you are interested in a detailed discussion of our architecture, you can check this [post](architecture).
+For that reason, I will only focus on two of the main technologies that compose our architecture. If you are interested in a detailed discussion of our architecture, you can check this [post](architecture).
 
 **VueJS** is a front-end framework for building single-page applications that has many advantages such as: 
 * Simplicity,
