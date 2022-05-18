@@ -85,7 +85,26 @@ The KIP4You Generator is a key tool in our solution because it accelerates the d
 
 ### SCRUB4PA
 
-The SCRUB4PA (*SCRUB for Process Automation*) is a software development process that defines how we build a KIPApp. It is based on agile practices and encompasses _Phases_, _Activities_, _Roles_, _Artifacts_, _Templates_, and _Tools_ used throughout the development process of a KIPApp.
+The SCRUB4PA (*SCRUB for Process Automation*) is a software development process that defines how we build a KIPApp. It is based on agile practices and encompasses _Phases_, _Activities_, _Roles_, _Artifacts_, _Templates_, and _Tools_ used throughout the development process of a 
+KIPApp.
+
+These three components together compose our Platform for Process Automation and allow us to accelerate the development of modern web application
+
+
+## History
+
+The PAP was originally derived from an academic research agenda conducted by the _[AgileKIP Group](http://agilekip.org)_ that focuses on _Knowledge Intensive Processes_. 
+But in 2019, we started using the PAP in the industry and since then we have automated dozens of processes in a few companies.
+You can see in the image below a summary of the history of our platform.
+
+
+## Cases
+
+We have been using our platform in the industry since 2019 and developed a few KIPApps for a variety of industries and sectors to automate processes such as:
+
+* **Quotation Process**: a process for a procurement area that replaced a messy exchange of multiple emails and phone calls for an organized sequence of forms and automatic emails supported by a KIPApp. This solution has transformed this area and brought many gains to the sector. To check more about this case check this [post](case-study-quotation-process).
+* 
+
 
 
 
