@@ -94,15 +94,17 @@ These three components together compose our Platform for Process Automation and 
 ## PAP Timeline
 
 The PAP was originally derived from an academic research agenda conducted by the _[AgileKIP Group](http://agilekip.org)_ that focuses on _Knowledge Intensive Processes_. 
-But in 2019, we started using the PAP in the industry and since then we have automated dozens of processes in a few companies.
-You can see in the image below a summary of the history of our platform.
+In 2018, we released the first version of the platform (_PAP 1.0_) and in 2019 we conducted the first POC (Proof of Concept) in the industry. In 2020, we launched the second version of the platform (_PAP 2.0_) that has been used since then to automate dozens of processes.
+The third release of the platform (_PAP 3.0_) was just released and among the new features, we can mention the SCRUB4PU and support for modularization. 
+But that's a subject for another post. 
 
-<img width="600" alt="PAP Timeline" src="https://user-images.githubusercontent.com/4369840/169098980-5d4281e1-9d1c-4f93-a42c-bbe18e2eff86.png">
+
+<img width="700" alt="Screen Shot 2022-05-18 at 12 58 28" src="https://user-images.githubusercontent.com/4369840/169099902-a249cab9-739c-4db3-bcb3-3b097841c60c.png">
 
 
-## Cases
+## Cases in the industry
 
-We have been using our platform in the industry since 2019 and developed a few KIPApps for a variety of industries and sectors to automate processes such as:
+We have been using our platform in the industry since 2019 to develop KIPApps for a variety of industries and sectors to automate processes such as:
 
 * **Quotation Process**: a process for a procurement area that replaced a messy exchange of multiple emails and phone calls for an organized sequence of forms and automatic emails supported by a KIPApp. This solution has transformed this area and brought many gains to the sector. To check more about this case check this [post](case-study-quotation-process).
 * **Process XPTO1**: a process...
