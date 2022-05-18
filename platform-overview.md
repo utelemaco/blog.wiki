@@ -4,6 +4,7 @@ This post aims at presenting an overview of our platform for process automation 
 
 ## What problem are we targeting?
 
+<img src="https://images-na.ssl-images-amazon.com/images/I/51gTfzO7ngL.jpg" alt="Houston we have a problem" width="350" align="left" />
 In spite of the huge amount of money and effort that has been invested in IT solutions, the reality is that, for many companies, most of their critical business processes are still being conducted without proper systems. 
 Have you ever heard about processes that are conducted through emails exchange, phone calls, and manual integration between systems?
 
@@ -16,6 +17,10 @@ This scenario may produce a collection of problems such as:
 I've just mentioned a few problems but I'm sure we can increase this list with many other issues and the most difficult should be to pick the one that affects your company the most. 
 So, if you are facing problems like those in your company, you are not alone. 
 It's quite the opposite, we see these pains in almost every client that reaches us and we believe that the solution involves automation and systematization of their processes.
+
+<br>
+<br>
+<br>
 
 ## How to solve such a problem?
 
@@ -64,7 +69,7 @@ Our solution for build PAP is based on three components:
 * A Blueprint Generator
 * A Sofware Development Process
 
-![kip4you-overview](https://user-images.githubusercontent.com/4369840/168924101-fd719ac1-396d-4f28-891d-a08cdb367804.jpeg)
+![kip4you-overview](https://user-images.githubusercontent.com/4369840/168964002-1ff8d3cd-40a5-4e3a-8949-a438014d18d9.jpeg)
 
 
 ### Reference Architecture
