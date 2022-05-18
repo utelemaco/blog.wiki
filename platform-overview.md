@@ -75,6 +75,16 @@ The reference architecture (RA) provides the backbone of a KIPApp and is compose
 * **Extensions** are components that allow the integration of the KIPApp with the process engine Camunda. These extensions change the normal flow control and delegate it to the process engine.
 * **Connectors** are components that allow the application to seamlessly integrate with the external world. Examples of connectors include *Email Connector* used to send email throughout the process execution, *RestAPI Connector* to invoke Rest API, *JMS Connector* to execute messaging communication, *AWS Connectors* that allow integration with the main AWS services. The connectors are designed to be highly configurable. 
 
+### KIP4You Generator
+
+The KIP4You Generator is a tool to quickly generate, develop, & deploy KIPApps.
+It's an extension of the JHipster Generator (technically it's a JHipster blueprint) that overrides many sub generators and provides its own templates and functionalities.
+The KIP4You Generator is a key tool in our solution because it accelerates the development process by scaffolding a huge amount of code that without the generator it would be generated manually.
+
+
+
+
+
 
 
  
