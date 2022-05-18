@@ -4,7 +4,7 @@ This post aims at presenting an overview of our platform for process automation 
 
 ## What problem are we targeting?
 
-<img src="https://images-na.ssl-images-amazon.com/images/I/51gTfzO7ngL.jpg" alt="Houston we have a problem" width="350" align="left" />
+<img src="https://user-images.githubusercontent.com/4369840/168965767-1865f513-ea2d-458d-82b4-abe8b33a98c3.jpg" alt="Houston we have a problem" width="350" align="left" />
 In spite of the huge amount of money and effort that has been invested in IT solutions, the reality is that, for many companies, most of their critical business processes are still being conducted without proper systems. 
 Have you ever heard about processes that are conducted through emails exchange, phone calls, and manual integration between systems?
 
@@ -18,13 +18,9 @@ I've just mentioned a few problems but I'm sure we can increase this list with m
 So, if you are facing problems like those in your company, you are not alone. 
 It's quite the opposite, we see these pains in almost every client that reaches us and we believe that the solution involves automation and systematization of their processes.
 
-<br>
-<br>
-<br>
-
 ## How to solve such a problem?
 
-As I said, we truly believe that processes should be supported for proper systems (we have *process* in our name) and that is our specialty: **building systems focused on processes, AKA Process Aware Systems**.
+As I said, we truly believe that processes should be supported by proper systems and that is our mission: **building systems focused on processes, AKA Process Aware Systems**. We name such a category of applications as KIPApp (which stands for *Knowledge Intensive Process Application*).
 
 ## Why are we different from other players and why do we believe our solution is soo good?
 
@@ -53,11 +49,12 @@ For that reason, I will only focus on two of the main technologies that compose 
 Again, I don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that I would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, they represent almost the entire market share of solutions for this niche.
 
 **Spring Boot** is a framework based on Java and Spring that is used to build the back-end layer of our applications. 
-I believe that you have ever heard about Java and Spring in the last few years but in case you are not familiar with those technologies you can find a great article
+I believe you have heard about Java and Spring before but in case you are not familiar with those technologies you can find a great article
 [here](https://springtutorials.com/twelve-reasons-to-use-spring-framework/).
 To summarize the benefits of this framework we can mention: 
 * **Cloudiness**: ready to be deployed in a cloud platform,
-* **Huge Ecosystem**: Since Spring Boot is ultimately a Java-based framework, there is almost certainly a library to do anything you might need one day. And if not, we can build it for you.
+* **Quick Development**: ,
+* **Large Ecosystem**: Since Spring Boot is ultimately a Java-based framework, there is almost certainly a library to do anything you might need one day. And if not, we can build it for you.
 
 Now that I talked about what we are developing (modern web applications based on VueJS and Spring Boot) let me show you the best part: how we are building such applications in a competitive way.
 
@@ -66,7 +63,7 @@ Now that I talked about what we are developing (modern web applications based on
 Our solution for build PAP is based on three components:
 
 * A Reference Architecture
-* A Blueprint Generator
+* A Generator
 * A Sofware Development Process
 
 ![kip4you-overview](https://user-images.githubusercontent.com/4369840/168964002-1ff8d3cd-40a5-4e3a-8949-a438014d18d9.jpeg)
