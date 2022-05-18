@@ -117,7 +117,9 @@ We have been using our platform in the industry since 2019 to develop KIPApps fo
 
 
 
+## Summary
 
+I think we are almost finishing 
 
 
 
