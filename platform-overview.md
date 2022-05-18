@@ -1,4 +1,4 @@
-# Platform Overview
+# PAP: Platform for Process Automation, a (very) brief overview
 
 This post aims at presenting an overview of our platform for process automation and after reading it, you will understand how we can help you boost the automation of processes in your company.
 
@@ -103,7 +103,8 @@ You can see in the image below a summary of the history of our platform.
 We have been using our platform in the industry since 2019 and developed a few KIPApps for a variety of industries and sectors to automate processes such as:
 
 * **Quotation Process**: a process for a procurement area that replaced a messy exchange of multiple emails and phone calls for an organized sequence of forms and automatic emails supported by a KIPApp. This solution has transformed this area and brought many gains to the sector. To check more about this case check this [post](case-study-quotation-process).
-* 
+* **Process XPTO1**: a process...
+* **Process XPTO2**: a process...
 
 
 
