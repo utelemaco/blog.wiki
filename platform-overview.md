@@ -91,11 +91,13 @@ KIPApp.
 These three components together compose our Platform for Process Automation and allow us to accelerate the development of modern web application
 
 
-## History
+## PAP Timeline
 
 The PAP was originally derived from an academic research agenda conducted by the _[AgileKIP Group](http://agilekip.org)_ that focuses on _Knowledge Intensive Processes_. 
 But in 2019, we started using the PAP in the industry and since then we have automated dozens of processes in a few companies.
 You can see in the image below a summary of the history of our platform.
+
+<img width="600" alt="PAP Timeline" src="https://user-images.githubusercontent.com/4369840/169098980-5d4281e1-9d1c-4f93-a42c-bbe18e2eff86.png">
 
 
 ## Cases
