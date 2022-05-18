@@ -69,12 +69,11 @@ Our solution for build PAP is based on three components:
 
 ### Reference Architecture
 
-The reference architecture (RA) provides the backbone of a KIPApp and combines elements from the front-end and back-end layers.
-The components that compose the RA are *Native Features*, *Extensions*, and *Connectors*.
+The reference architecture (RA) provides the backbone of a KIPApp and is composed of the following elements: *Native Features*, *Extensions*, and *Connectors*.
 
-* **Native Features** are common features already provided by the reference architecture (that means you don't have to repeat the code in each KIPApp). Examples of native features include *management of the deployed processes*, *searchable task list*, *user management*, etc. This post [here](native-features) presents in more detail all the native features present in a KIPApp.
-* **Extensions** allow the integration of the KIPApp with the process engine Camunda.
-* **Connectors** are (high configurable) components that allow the application to seamlessly integrate with the external world. Examples of connectors include *Email Connector* used to send email through the process execution, *RestAPI Connector* to invoke Rest API, *JMS Connector* to execute messaging communication, *AWS Connectors* that allow integration with the main AWS services.
+* **Native Features** are common features already provided by the reference architecture (that means you don't have to repeat the code of these features in each KIPApp). Examples of native features include *management of the deployed processes*, *searchable task list*, *user management*, etc. This post [here](native-features) discusses in more detail the native features present in a KIPApp.
+* **Extensions** are components that allow the integration of the KIPApp with the process engine Camunda. These extensions change the normal flow control and delegate it to the process engine.
+* **Connectors** are components that allow the application to seamlessly integrate with the external world. Examples of connectors include *Email Connector* used to send email throughout the process execution, *RestAPI Connector* to invoke Rest API, *JMS Connector* to execute messaging communication, *AWS Connectors* that allow integration with the main AWS services. The connectors are designed to be highly configurable. 
 
 
 
