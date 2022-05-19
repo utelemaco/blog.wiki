@@ -53,13 +53,18 @@ _Vibrant Community_, and
 _Huge Ecosystem_ (there are many available components and libraries ready to use).
 Again, I don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that I would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, VueJS represents almost the entire market share of solutions for this niche.
 
-**Spring Boot** is a framework based on Java and Spring that is used to build the back-end layer of our applications. 
-I believe you have heard about Java and Spring before but in case you are not familiar with those technologies you can find a great article
+**Spring Boot** is a framework based on Java and Spring that is used to build the back-end layer of our applications and its benefits include:
+_Fast and easy prototyping and development of backend services_,
+_Reduced amounts of source code_,
+_Many out-of-the-box functionalities_,
+_Simple setup and management_,
+_Large Ecosystem_ (since SpringBoot is ultimately a Java-based framework, there is almost certainly a library to do anything you might need one day. And if not, we can build it for you),
+_Industry pattern and player_,
+_Easier to recruit and hire developers_,
+_Passionated community that supports the technology_,
+ and _Many training programs focused on the technology_.
+In case you are not familiar with Spring Boot and Java you can find a great article
 [here](https://springtutorials.com/twelve-reasons-to-use-spring-framework/).
-To summarize the benefits of this framework we can mention: 
-* **Cloudiness**: ready to be deployed in a cloud platform,
-* **Quick Development**: ,
-* **Large Ecosystem**: Since Spring Boot is ultimately a Java-based framework, there is almost certainly a library to do anything you might need one day. And if not, we can build it for you.
 
 Now that I talked about what we are developing (modern web applications based on VueJS and Spring Boot) let me show you the best part: how we are building such applications in a competitive way.
 
