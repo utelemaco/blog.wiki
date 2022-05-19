@@ -113,11 +113,14 @@ But that's a subject for another post.
 
 ## Cases in the industry
 
-We have been using our platform in the industry since 2019 to develop KIPApps for a variety of industries and sectors to automate processes such as:
+We have been using our platform in the industry since 2019 to develop KIPApps for a variety of industries and sectors to automate processes. 
+Below is a very short description of two of these examples:
 
-* **Quotation Process**: a process for a procurement area that replaced a messy exchange of multiple emails and phone calls for an organized sequence of forms and automatic emails supported by a KIPApp. This solution has transformed this area and brought many gains to the sector. To check more about this case check this [post](case-study-quotation-process).
-* **Process XPTO1**: a process...
-* **Process XPTO2**: a process...
+
+* **Quotation Process**: a process for a procurement area that performs the pricing of 4 different types of services with the suppliers. 
+The automation of the quotation process replaced a messy exchange of multiple emails and phone calls for an organized sequence of forms and automatic emails. For this process, we also implement integrations that assertively define relevant information for the process, such as distance between two locations and toll fees, reducing input divergences by users through the processes. 
+
+* **Dispute Process**: allows the customer to protest the values and conditions of the contracted services in a simplified and unified way, with information validated through integration with the company's accounting and operating systems. This solution has transformed this area and brought many gains to the company and its customers.
 
 
 
