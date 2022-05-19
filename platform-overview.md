@@ -44,7 +44,7 @@ For that reason, I will only focus on two of the main technologies that compose 
 **VueJS** is a front-end framework for building single-page applications that has many advantages such as: 
 _Simplicity_,
 _Component-based Architecture and Reusability_, 
-_High performance,
+_High performance_,
 _Vast Documentation_,
 _Cross-platform and Responsiveness_,
 _Vibrant Community_, and
