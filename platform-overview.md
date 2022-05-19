@@ -24,7 +24,7 @@ As I said, we truly believe that processes should be supported by proper systems
 
 ## Why are we different from other players and why do we believe our solution is soo good?
 
-In a nutshell, we developed a Process Automation Platform (PAP) that allows us to **build modern applications in a competitive way**. 
+We developed a platform, named Process Automation Platform (PAP), that allows us to **build modern applications in a competitive way**. 
 Wait a minute, *"modern application"* and *"competitive way"*? Too good to be true right?!
 So let's dive into this a little bit. 
 
@@ -46,7 +46,7 @@ For that reason, I will only focus on two of the main technologies that compose 
 * Vibrant Community, and
 * Huge Ecosystem (there are many available frameworks and libraries ready to use).
 
-Again, I don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that I would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, they represent almost the entire market share of solutions for this niche.
+Again, I don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that I would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, VueJS represents almost the entire market share of solutions for this niche.
 
 **Spring Boot** is a framework based on Java and Spring that is used to build the back-end layer of our applications. 
 I believe you have heard about Java and Spring before but in case you are not familiar with those technologies you can find a great article
@@ -58,9 +58,9 @@ To summarize the benefits of this framework we can mention:
 
 Now that I talked about what we are developing (modern web applications based on VueJS and Spring Boot) let me show you the best part: how we are building such applications in a competitive way.
 
-### Process Automation Platform
+### Process Automation Platform (PAP)
 
-Our solution for build PAP is based on three components:
+Our solution for building KIPApps is based on three components as depicted in the figure below:
 
 * A Reference Architecture
 * A Generator
@@ -90,10 +90,9 @@ The KIP4You Generator is a key tool in our solution because it accelerates the d
 
 ### SCRUB4PA
 
-The SCRUB4PA (*SCRUB for Process Automation*) is a software development process that defines how we build a KIPApp. It is based on agile practices and encompasses _Phases_, _Activities_, _Roles_, _Artifacts_, _Templates_, and _Tools_ used throughout the development process of a 
-KIPApp.
+The SCRUB4PA (*SCRUB for Process Automation*) is a software development process that defines how we build a KIPApp. It is based on agile practices and encompasses _Phases_, _Activities_, _Roles_, _Artifacts_, _Templates_, and _Tools_ used throughout the development of a KIPApp.
 
-These three components together compose our Platform for Process Automation and allow us to accelerate the development of modern web application
+These three components together compose our Platform for Process Automation and allow us to build modern web applications in a competitive way.
 
 
 ## PAP Timeline
