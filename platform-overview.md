@@ -42,13 +42,13 @@ the systems we build are based on one of the most modern tool stacks in the soft
 For that reason, I will only focus on two of the main technologies that compose our architecture. If you are interested in a detailed discussion of our architecture, you can check this [post](architecture).
 
 **VueJS** is a front-end framework for building single-page applications that has many advantages such as: 
-* Simplicity,
-* Component-based Architecture and Reusability, 
-* High performance,
-* Vast Documentation,
-* Cross-platform and Responsiveness,
-* Vibrant Community, and
-* Huge Ecosystem (there are many available frameworks and libraries ready to use).
+_Simplicity_,
+_Component-based Architecture and Reusability_, 
+_High performance,
+_Vast Documentation_,
+_Cross-platform and Responsiveness_,
+_Vibrant Community_, and
+_Huge Ecosystem_ (there are many available components and libraries ready to use).
 
 Again, I don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that I would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, VueJS represents almost the entire market share of solutions for this niche.
 
