@@ -49,7 +49,6 @@ _Vast Documentation_,
 _Cross-platform and Responsiveness_,
 _Vibrant Community_, and
 _Huge Ecosystem_ (there are many available components and libraries ready to use).
-
 Again, I don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that I would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, VueJS represents almost the entire market share of solutions for this niche.
 
 **Spring Boot** is a framework based on Java and Spring that is used to build the back-end layer of our applications. 
