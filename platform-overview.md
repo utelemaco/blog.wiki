@@ -18,9 +18,13 @@ I've just mentioned a few problems but I'm sure we can increase this list with m
 So, if you are facing problems like those in your company, you are not alone. 
 It's quite the opposite, we see these pains in almost every client that reaches us and we believe that the solution involves automation and systematization of their processes.
 
-## How to solve such a problem?
+## How to solve such a problem? Let's build more PAISs!
 
-As I said, we truly believe that processes should be supported by proper systems and that is our mission: **building systems focused on processes, AKA Process Aware Systems**. We name such a category of applications as KIPApp (which stands for *Knowledge Intensive Process Application*).
+We believe that processes should be supported by specialized systems.
+In this context, a Process-Aware Information System (PAIS) fills this gap since it manages and executes operational processes involving people, applications, and information sources on the basis of process models.
+
+Actually, we took it a step further and built Process-Aware Information Systems whose flow is in fact controlled by a process machine.
+We name such a category of applications as KIPApp (which stands for *Knowledge Intensive Process Application*).
 
 ## Why are we different from other players and why do we believe our solution is soo good?
 
