@@ -22,7 +22,6 @@ It's quite the opposite, we see these pains in almost every client that reaches 
 
 We believe that processes should be supported by specialized systems.
 In this context, a Process-Aware Information System (PAIS) fills this gap since it manages and executes operational processes involving people, applications, and information sources on the basis of process models.
-
 Actually, we took it a step further and built Process-Aware Information Systems whose flow is in fact controlled by a process machine.
 We name such a category of applications as KIPApp (which stands for *Knowledge Intensive Process Application*).
 
