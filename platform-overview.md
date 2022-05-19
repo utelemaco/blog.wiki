@@ -34,6 +34,10 @@ So let's dive into this a little bit.
 
 ### Modern Applications
 
+![modern-applications-vuejs-springboot](https://user-images.githubusercontent.com/4369840/169358776-338ea729-b4a8-4100-b772-7c685fdd768b.jpeg)
+
+<img src="https://user-images.githubusercontent.com/4369840/169358776-338ea729-b4a8-4100-b772-7c685fdd768b.jpeg" alt="Modern Applications with VueJS and SpringBoot" width="350" align="left" />
+
 We have a large experience in building web applications for many industries and sectors and 
 the systems we build are based on one of the most modern tool stacks in the software industry:
 **VueJS** and **Spring Boot**.
