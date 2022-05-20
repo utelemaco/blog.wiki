@@ -104,7 +104,7 @@ The main idea behind these elements is to reuse the most common integration comp
 
 The KIP4You Generator is a tool to quickly generate, develop, & deploy KIPApps.
 It's an extension of the JHipster Generator (technically it's a JHipster blueprint) that overrides many sub generators and provides its own templates and functionalities.
-The KIP4You Generator is a key tool in our solution because it accelerates the development process by scaffolding a huge amount of code that without the generator it would be generated manually.
+The KIP4You Generator is a key tool in our solution because it accelerates the development process by scaffolding a huge amount of code that without the generator it would be coded manually.
 
 ### SCRUB4PA
 
