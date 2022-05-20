@@ -9,29 +9,33 @@ In spite of the huge amount of money and effort that has been invested in IT sol
 Have you ever heard about processes that are conducted through emails exchange, phone calls, and manual integration between systems?
 
 This scenario may produce a collection of problems such as:
-* *Accountability*: it's hard to say which participant is right and which has made a mistake when something wrong happened during the execution of a process.
 * *Productivity*: it's also hard to know what workers are doing the work properly and what workers are not.
 * *Optimization*: how can we improve processes if they are explicit?
 * *Integration*: performing integrations manually is one of the most error-prone and costly activities in a process.
+* *Accountability*: it's hard to say which participant is right and which has made a mistake when something wrong happened during the execution of a process.
+
 
 I've just mentioned a few problems but I'm sure we can increase this list with many other issues and the most difficult should be to pick the one that affects your company the most. 
 So, if you are facing problems like those in your company, you are not alone. 
-It's quite the opposite, we see these pains in almost every client that reaches us and we believe that the solution involves automation and systematization of their processes.
+It's quite the opposite. We see these pains in almost every client that reaches us and we believe that the solution involves the automation and systematization of their processes.
 
-## How to solve such a problem? Let's build more KIPApps!
+## How to solve such problems? Let's build more KIPApps!
 
 We believe that processes should be supported by specialized systems.
-In this context, a Process-Aware Information System (PAIS) fills this gap since it manages and executes operational processes involving people, applications, and information sources on the basis of process models.
-Actually, we took it a step further and built Process-Aware Information Systems whose flow is in fact controlled by a process machine.
+In this context, a Process-Aware Information System (PAIS) fills this gap since it manages and executes operational processes involving people, applications, and information sources on the basis of process models. Thus, having the process model as a first-class citizen solves natively most of the problems before mentioned.
+Actually, we took it a step further and built a platform that aids the development of Process-Aware Information Systems whose flow is in fact controlled by a process engine.
 We name such a category of applications as KIPApp (which stands for *Knowledge Intensive Process Application*).
+You can check this [post](kip-agenda) for more information about our Knowledge Intensive research agenda.
 
-## Why are we different from other players and why do we believe our solution is soo good?
+<!-- Why are we different from other players and why do we believe our solution is soo good? -->
 
-We developed a platform, named Process Automation Platform (PAP), that allows us to **build modern applications in a competitive way**. 
-Wait a minute, *"modern application"* and *"competitive way"*? Too good to be true right?!
+## Our proposal for boosting the development KIPApps
+
+We developed a platform, named Process Automation Platform (PAP), that allows us to **build modern process-aware applications in a competitive way**. 
+Wait a minute, *"modern process-aware application"* and *"competitive way"*? Too good to be true right?!
 So let's dive into this a little bit. 
 
-### Modern Applications
+### Modern Process-Aware Applications
 
 <img src="https://user-images.githubusercontent.com/4369840/169358776-338ea729-b4a8-4100-b772-7c685fdd768b.jpeg" alt="Modern Applications with VueJS and SpringBoot" width="350" align="right" />
 
@@ -82,8 +86,13 @@ Our solution for building KIPApps is based on three components as depicted in th
 
 The reference architecture (RA) represents the backbone of a KIPApp and is composed of the following elements: *Native Features*, *Extensions*, and *Connectors*.
 
-* **Native Features** are common features already provided by the reference architecture (that means you don't have to repeat the code of these features in each KIPApp). Examples of native features include *management of the deployed processes*, *searchable task list*, *user management*, etc. This post [here](native-features) discusses in more detail the native features present in a KIPApp.
-* **Extensions** are components that allow seamless integration of the KIPApp with the Camunda process engine. These extensions change the normal flow control and delegate it to the process engine.
+* **Native Features** are common features already provided by the reference architecture (that means you don't have to repeat the code of these features in each KIPApp). Examples of native features include 
+*Advanced Task List*, 
+*Start Process*, 
+*Process Instances Dashboard*, 
+*Management of the deployed processes*, 
+*User Management*, etc. This post [here](native-features) discusses in more detail the native features present in a KIPApp.
+* **Extensions** are components that allow seamless integration of the KIPApp with the Camunda process engine. 
 * **Connectors** are components that allow the application to quickly integrate with the external world. Examples of connectors include 
 *Email Connector* used to automatically send email throughout the process execution, 
 *RestAPI Connector* to integrate with other systems through Rest APIs, 
