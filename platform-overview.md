@@ -1,6 +1,6 @@
 # PAP: Platform for Process Automation, a (very) brief overview
 
-This post aims at presenting an overview of our platform for process automation and after reading it, you will understand how we can help you boost the automation of processes in your company.
+This post aims at presenting a brief overview of our platform for process automation. After reading it, you will understand how we can help you boost the automation of processes in your company.
 
 ## What problem are we targeting?
 
@@ -14,7 +14,6 @@ This scenario may produce a collection of problems such as:
 * *Integration*: performing integrations manually is one of the most error-prone and costly activities in a process.
 * *Accountability*: it's hard to say which participant is right and which has made a mistake when something wrong happened during the execution of a process.
 
-
 I've just mentioned a few problems but I'm sure we can increase this list with many other issues and the most difficult should be to pick the one that affects your company the most. 
 So, if you are facing problems like those in your company, you are not alone. 
 It's quite the opposite. We see these pains in almost every client that reaches us and we believe that the solution involves the automation and systematization of their processes.
@@ -22,8 +21,9 @@ It's quite the opposite. We see these pains in almost every client that reaches 
 ## How to solve such problems? Let's build more KIPApps!
 
 We believe that processes should be supported by specialized systems.
-In this context, a Process-Aware Information System (PAIS) fills this gap since it manages and executes operational processes involving people, applications, and information sources on the basis of process models. Thus, having the process model as a first-class citizen solves natively most of the problems before mentioned.
-Actually, we took a step further and built a platform that aids the development of Process-Aware Information Systems whose flow is in fact controlled by a process engine.
+In this context, a Process-Aware Information System (PAIS) fills this gap since it manages and executes operational processes involving people, applications, and information sources on the basis of process models. 
+Thus, having the process model as a first-class citizen solves natively most of the problems before mentioned.
+In our proposal, we took a step further and built a platform that aids the development of Process-Aware Information Systems whose flow is in fact controlled by a process engine.
 We name such a category of applications as KIPApp (which stands for *Knowledge Intensive Process Application*).
 Below you can see some views from a demo KIPApp named TravelPlan Application.
 
@@ -42,8 +42,7 @@ So let's dive into this a little bit.
 <img src="https://user-images.githubusercontent.com/4369840/169358776-338ea729-b4a8-4100-b772-7c685fdd768b.jpeg" alt="Modern Applications with VueJS and SpringBoot" width="350" align="right" />
 
 We have an extensive experience in building web applications based on modern development tools and frameworks that allow 
-the construction of systems with rich user interface (UX), focused on DevOps and cloud-native distribution, seamless integration with third-party applications
-through messaging and REST API, etc.
+the construction of systems with rich user interface (UX), focused on DevOps and cloud-native distribution, seamlessly integrated with third-party applications through messaging and REST API, etc.
 
 Regarding a KIPApp, its software architecture is based on one of the most modern tool stacks in the software industry:
 **VueJS** and **Spring Boot**.
@@ -94,7 +93,7 @@ The reference architecture (RA) represents the backbone of a KIPApp and is compo
 
 * **Native Features** are common features already provided by the reference architecture (that means you don't have to repeat the code of these features in each KIPApp). Examples of native features include 
 *Advanced Task List*, 
-*Start Process*, 
+*Start-Process*, 
 *Process Instances Dashboard*, 
 *Management of the deployed processes*, 
 *User Management*, etc. This post [here](native-features) discusses in more detail the native features present in a KIPApp.
@@ -128,7 +127,7 @@ But that's a subject for another post.
 
 ![PAP Timeline](https://user-images.githubusercontent.com/4369840/169871674-f434fc2f-5087-40de-aa8c-107efe392047.png)
 
-
+<!--
 ## Cases in the industry
 
 We have been using our platform in the industry since 2019 to develop KIPApps for a variety of industries and sectors to automate processes. 
@@ -139,12 +138,16 @@ Below is a very short description of two of these examples:
 The automation of the quotation process replaced a messy exchange of multiple emails and phone calls for an organized sequence of forms and automatic emails. For this process, we also implement integrations that assertively define relevant information for the process, such as distance between two locations and toll fees, reducing input divergences by users through the processes. 
 
 * **Dispute Process**: allows the customer to protest the values and conditions of the contracted services in a simplified and unified way, with information validated through integration with the company's accounting and operating systems. This solution has transformed this area and brought many gains to the company and its customers.
-
+-->
 
 
 ## Summary
 
-I think we are almost finishing 
+The lack of proper systems to support the execution of organizational processes is still a problem present in many organizations and our mission at KIP4You is to help such companies by developing process-aware applications focused on their business.
+In this post, I presented a very brief overview of the KIP4You Platform for Process Automation (PAP), a platform based on an open-source solution that boosts the development of a category of applications that we called KIPApp.
+Do not excite to contact us if you are interested in trying our platform for automating and systematizing your company's processes. 
+We are very excited about our solution and I look forward to having the opportunity to talk a little more about it.
+
 
 
 
