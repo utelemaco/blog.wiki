@@ -41,8 +41,11 @@ So let's dive into this a little bit.
 
 <img src="https://user-images.githubusercontent.com/4369840/169358776-338ea729-b4a8-4100-b772-7c685fdd768b.jpeg" alt="Modern Applications with VueJS and SpringBoot" width="350" align="right" />
 
-We have a large experience in building web applications for many industries and sectors and 
-the systems we build are based on one of the most modern tool stacks in the software industry:
+We have an extensive experience in building web applications based on modern development tools and frameworks that allow 
+the construction of systems with rich user interface (UX), focused on DevOps and cloud-native distribution, seamless integration with third-party applications
+through messaging and REST API, etc.
+
+Regarding a KIPApp, its software architecture is based on one of the most modern tool stacks in the software industry:
 **VueJS** and **Spring Boot**.
 
 > **Disclaimer**: I don't want to be too technical in this post. 
@@ -71,7 +74,7 @@ _Passionated community that supports the technology_,
 In case you are not familiar with Spring Boot and Java you can find a great article
 [here](https://springtutorials.com/twelve-reasons-to-use-spring-framework/).
 
-Now that I talked about what we are developing (modern web applications based on VueJS and Spring Boot) let me show you the best part: how we are building such applications in a competitive way.
+Now that I talked about what we are developing (process-aware applications based on modern tools and frameworks) let me show you the best part: how we are building such applications in a competitive way.
 
 ### Kip4You Process Automation Platform (KIP4You PAP)
 
