@@ -144,8 +144,8 @@ The automation of the quotation process replaced a messy exchange of multiple em
 ## Summary
 
 The lack of proper systems to support the execution of organizational processes is still a problem present in many organizations and our mission at KIP4You is to help such companies by developing process-aware applications focused on their business.
-In this post, I presented a very brief overview of the KIP4You Platform for Process Automation (PAP), a platform based on an open-source solution that boosts the development of a category of applications that we called KIPApp.
-Do not excite to contact us if you are interested in trying our platform for automating and systematizing your company's processes. 
+In this post, I presented a very brief overview of the KIP4You Process Automation Platform (PAP), a platform based on an open-source solution that boosts the development of a category of applications that we called KIPApp.
+Do not hesitate to contact us if you are interested in trying our platform for automating and systematizing your company's critical processes. 
 We are very excited about our solution and I look forward to having the opportunity to talk a little more about it.
 
 
