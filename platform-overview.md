@@ -123,7 +123,7 @@ In 2018, we released the first version of the platform (_PAP 1.0_) and in 2019 w
 The third release of the platform (_PAP 3.0_) was just released and among the new features, we can mention the SCRUB4PU and support for modularization. 
 But that's a subject for another post. 
 
-<img width="700" alt="PAP Timeline" src="https://user-images.githubusercontent.com/4369840/169361363-1c7a5da9-139e-440c-83b9-7416ba340635.png">
+<img width="700" alt="PAP Timeline" src="https://user-images.githubusercontent.com/4369840/169871674-f434fc2f-5087-40de-aa8c-107efe392047.png">
 
 
 
