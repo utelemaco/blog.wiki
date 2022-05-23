@@ -23,9 +23,11 @@ It's quite the opposite. We see these pains in almost every client that reaches 
 
 We believe that processes should be supported by specialized systems.
 In this context, a Process-Aware Information System (PAIS) fills this gap since it manages and executes operational processes involving people, applications, and information sources on the basis of process models. Thus, having the process model as a first-class citizen solves natively most of the problems before mentioned.
-Actually, we took it a step further and built a platform that aids the development of Process-Aware Information Systems whose flow is in fact controlled by a process engine.
+Actually, we took a step further and built a platform that aids the development of Process-Aware Information Systems whose flow is in fact controlled by a process engine.
 We name such a category of applications as KIPApp (which stands for *Knowledge Intensive Process Application*).
-You can check this [post](kip-agenda) for more information about our Knowledge Intensive research agenda.
+Below you can see some views from a demo KIPApp named TravelPlan Application.
+
+![TravelPlanApp](https://user-images.githubusercontent.com/4369840/169856648-a64f1eae-1e62-44ec-bda1-118d84d8ae5e.jpg)
 
 <!-- Why are we different from other players and why do we believe our solution is soo good? -->
 
@@ -71,9 +73,10 @@ In case you are not familiar with Spring Boot and Java you can find a great arti
 
 Now that I talked about what we are developing (modern web applications based on VueJS and Spring Boot) let me show you the best part: how we are building such applications in a competitive way.
 
-### Process Automation Platform (PAP)
+### Kip4You Process Automation Platform (KIP4You PAP)
 
-Our solution for building KIPApps is based on three components as depicted in the figure below:
+Our solution for building KIPApps is based on the [AgileKIP Process Automation Platform](https://agilekip.github.io/pap-documentation/), an open-source platform hosted by the AgileKIP Research Group.
+Our proposal extended the open-source platform and is composed of three components as depicted in the figure below:
 
 * A Reference Architecture
 * A Generator
