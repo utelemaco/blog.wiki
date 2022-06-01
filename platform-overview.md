@@ -23,7 +23,7 @@ It's quite the opposite. We see these pains in almost every client that reaches 
 We believe that processes should be supported by specialized systems.
 In this context, a Process-Aware Information System (PAIS) fills this gap since it manages and executes operational processes involving people, applications, and information sources. PAIS requirements are described using process models such as BPMN, where activities, resources, decisions, events, and their relationships can be used to describe the flow of work.
 Thus, having the process model as a first-class citizen helps to solve natively most of the problems mentioned before.
-In our proposal, we took a step further and built a platform that supports the development of PAIS applications that executes on top of an open-source process engine.
+In our proposal, we took a step further and built a platform that supports the development of PAIS applications that execute on top of an open-source process engine.
 We name such a category of applications as KIPApp (which stands for *Knowledge Intensive Process Application*).
 Below you can see some views from a demo KIPApp named TravelPlan Application.
 
