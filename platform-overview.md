@@ -5,14 +5,14 @@ This post aims at presenting a brief overview of our platform for process automa
 ## What problem are we targeting?
 
 <img src="https://user-images.githubusercontent.com/4369840/168965767-1865f513-ea2d-458d-82b4-abe8b33a98c3.jpg" alt="Houston we have a problem" width="350" align="left" />
-In spite of the huge amount of money and effort that has been invested in IT solutions, the reality is that, for many companies, most of their critical business processes are still being conducted without proper systems. 
+In spite of the huge amount of money and effort that has been invested in IT solutions, the reality is that, for many companies, most of their critical business processes are still being conducted without the support of agile, modern, and user-friendly software systems. 
 Have you ever heard about processes that are conducted through emails exchange, phone calls, and manual integration between systems?
 
-This scenario may produce a collection of problems such as:
-* *Productivity*: it's also hard to know what workers are doing the work properly and what workers are not.
-* *Optimization*: how can we improve processes if they are explicit?
-* *Integration*: performing integrations manually is one of the most error-prone and costly activities in a process.
-* *Accountability*: it's hard to say which participant is right and which has made a mistake when something wrong happened during the execution of a process.
+This scenario may lead to several problems such as:
+* *Productivity*: It is hard to understand how resources (humans and/or machines) are performing!
+* *Optimization*: How can we improve processes if they are not explicit? It is hard to improve business operations without knowing bottlenecks, fail points, etc.
+* *Integration*: executing system to system integrations via copy-paste, emails, text files,  etc. is costly and error-prone.
+* *Accountability*: it's hard to pinpoint which resource (human/machine) is right when something wrong happened during the execution of a process.
 
 I've just mentioned a few problems but I'm sure we can increase this list with many other issues and the most difficult should be to pick the one that affects your company the most. 
 So, if you are facing problems like those in your company, you are not alone. 
@@ -21,9 +21,9 @@ It's quite the opposite. We see these pains in almost every client that reaches 
 ## How to solve such problems? Let's build more KIPApps!
 
 We believe that processes should be supported by specialized systems.
-In this context, a Process-Aware Information System (PAIS) fills this gap since it manages and executes operational processes involving people, applications, and information sources on the basis of process models. 
-Thus, having the process model as a first-class citizen solves natively most of the problems before mentioned.
-In our proposal, we took a step further and built a platform that aids the development of Process-Aware Information Systems whose flow is in fact controlled by a process engine.
+In this context, a Process-Aware Information System (PAIS) fills this gap since it manages and executes operational processes involving people, applications, and information sources. PAIS requirements are described using process models such as BPMN, where activities, resources, decisions, events, and their relationships can be used to describe the flow of work.
+Thus, having the process model as a first-class citizen helps to solve natively most of the problems mentioned before.
+In our proposal, we took a step further and built a platform that supports the development of PAIS applications that executes on top of an open-source process engine.
 We name such a category of applications as KIPApp (which stands for *Knowledge Intensive Process Application*).
 Below you can see some views from a demo KIPApp named TravelPlan Application.
 
@@ -44,11 +44,15 @@ So let's dive into this a little bit.
 We have an extensive experience in building web applications based on modern development tools and frameworks that allow 
 the construction of systems with rich user interface (UX), focused on DevOps and cloud-native distribution, seamlessly integrated with third-party applications through messaging and REST API, etc.
 
-Regarding a KIPApp, its software architecture is based on one of the most modern tool stacks in the software industry:
+
+Modern Process-Aware applications should provide light, fast, user-friendly, and rich interfaces on top of a reliable and scalable API where users manage (execute, view, query, delegate, etc) their tasks. In such an environment, the tasklist should allow users (process participants) to interact with the business process seamlessly.
+
+
+Our KipApp is then based on one of the most modern tool stacks in the software industry:
 **VueJS** and **Spring Boot**.
 
-> **Disclaimer**: I don't want to be too technical in this post. 
-For that reason, I will only talk about two of the main technologies that compose our architecture. If you are interested in a detailed discussion of our architecture, you can check this [post](architecture).
+> **Disclaimer**: We don't want to be too technical in this post. 
+For that reason, we will only talk about two of the main technologies that compose our architecture. If you are interested in a detailed discussion of our architecture, you can check this [post](architecture).
 
 **VueJS** is a front-end framework for building single-page applications that has many advantages such as: 
 _Simplicity_,
@@ -58,7 +62,7 @@ _Vast Documentation_,
 _Cross-platform and Responsiveness_,
 _Vibrant Community_, and
 _Huge Ecosystem_ (there are many available components and libraries ready to use).
-Again, I don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that I would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, VueJS represents almost the entire market share of solutions for this niche.
+Again, we don't want to be too technical in this post (you can find a great article about VueJS [here](https://www.monocubed.com/blog/advantages-of-vue-js/)) but the message that we would like to give you here is that VueJS is such an amazing framework for building beautiful and modern web applications and that, along with Angular and React, VueJS represents almost the entire market share of solutions for this niche.
 
 **Spring Boot** is a framework based on Java and Spring that is used to build the back-end layer of our applications and its benefits include:
 _Fast and easy prototyping and development of backend services_,
@@ -73,9 +77,9 @@ _Passionated community that supports the technology_,
 In case you are not familiar with Spring Boot and Java you can find a great article
 [here](https://springtutorials.com/twelve-reasons-to-use-spring-framework/).
 
-Now that I talked about what we are developing (process-aware applications based on modern tools and frameworks) let me show you the best part: how we are building such applications in a competitive way.
+Now that we talked about what we are developing (process-aware applications based on modern tools and frameworks) let me show you the best part: how we are building such applications in a competitive way.
 
-### Kip4You Process Automation Platform (KIP4You PAP)
+### In a competitive way: Kip4You Process Automation Platform (KIP4You PAP)
 
 Our solution for building KIPApps is based on the [AgileKIP Process Automation Platform](https://agilekip.github.io/pap-documentation/), an open-source platform hosted by the AgileKIP Research Group.
 Our proposal extended the open-source platform and is composed of three components as depicted in the figure below:
@@ -144,9 +148,9 @@ The automation of the quotation process replaced a messy exchange of multiple em
 ## Summary
 
 The lack of proper systems to support the execution of organizational processes is still a problem present in many organizations and our mission at KIP4You is to help such companies by developing process-aware applications focused on their business.
-In this post, I presented a very brief overview of the KIP4You Process Automation Platform (PAP), a platform based on an open-source solution that boosts the development of a category of applications that we called KIPApp.
+In this post, we presented a very brief overview of the KIP4You Process Automation Platform (PAP), a platform based on an open-source solution that boosts the development of a category of applications that we called KIPApp.
 Do not hesitate to contact us if you are interested in trying our platform for automating and systematizing your company's critical processes. 
-We are very excited about our solution and I look forward to having the opportunity to talk a little more about it.
+We are very excited about our solution and we look forward to having the opportunity to talk a little more about it.
 
 
 
