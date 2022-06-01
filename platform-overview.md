@@ -41,12 +41,7 @@ So let's dive into this a little bit.
 
 <img src="https://user-images.githubusercontent.com/4369840/169358776-338ea729-b4a8-4100-b772-7c685fdd768b.jpeg" alt="Modern Applications with VueJS and SpringBoot" width="350" align="right" />
 
-We have an extensive experience in building web applications based on modern development tools and frameworks that allow 
-the construction of systems with rich user interface (UX), focused on DevOps and cloud-native distribution, seamlessly integrated with third-party applications through messaging and REST API, etc.
-
-
-Modern Process-Aware applications should provide light, fast, user-friendly, and rich interfaces on top of a reliable and scalable API where users manage (execute, view, query, delegate, etc) their tasks. In such an environment, the tasklist should allow users (process participants) to interact with the business process seamlessly.
-
+Modern Process-Aware Applications should provide a tasklist that allows authorized users to manage (execute, view, query, delegate, etc) their tasks and interact with the business process seamlessly. These applications should provide rich user interfaces (light, fast, and user-friendly) on top of a reliable and scalable software architecture focused on DevOps and cloud-native distribution, easy integration with third-party applications through messaging and REST API, etc.
 
 Our KipApp is then based on one of the most modern tool stacks in the software industry:
 **VueJS** and **Spring Boot**.
