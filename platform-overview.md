@@ -1,4 +1,4 @@
-# PAP: Platform for Process Automation, a (very) brief overview
+# Process Automation Platform, a (very) brief overview
 
 This post aims at presenting a brief overview of our platform for process automation. After reading it, you will understand how we can help you boost the automation of processes in your company.
 
